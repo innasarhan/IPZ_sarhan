@@ -1,0 +1,126 @@
+﻿<Window x:Class="LiveQueueSystem.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Система електронної черги"
+        Height="650"
+        Width="650"
+        MinHeight="550"
+        MinWidth="500"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource WindowBackgroundBrush}">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+
+        <Border Background="White"
+                Margin="25"
+                Padding="30"
+                CornerRadius="12">
+
+            <StackPanel>
+
+                <TextBlock
+                    Text="СИСТЕМА ЕЛЕКТРОННОЇ ЧЕРГИ"
+                    FontSize="24"
+                    FontWeight="Bold"
+                    Foreground="{StaticResource TextBrush}"
+                    HorizontalAlignment="Center"
+                    TextWrapping="Wrap"
+                    TextAlignment="Center"/>
+
+                <TextBlock
+                    Text="Реєстрація відвідувача"
+                    FontSize="16"
+                    Foreground="#64748B"
+                    HorizontalAlignment="Center"
+                    Margin="0,10,0,25"/>
+
+                <TextBlock
+                    Text="Ім'я:"
+                    FontSize="16"
+                    FontWeight="SemiBold"
+                    Margin="0,0,0,8"/>
+
+                <TextBox
+                    x:Name="FirstNameTextBox"
+                    Height="40"
+                    FontSize="16"
+                    Padding="10,0"
+                    MaxLength="50"
+                    VerticalContentAlignment="Center"
+                    Margin="0,0,0,15"/>
+
+                <TextBlock
+                    Text="Прізвище:"
+                    FontSize="16"
+                    FontWeight="SemiBold"
+                    Margin="0,0,0,8"/>
+
+                <TextBox
+                    x:Name="LastNameTextBox"
+                    Height="40"
+                    FontSize="16"
+                    Padding="10,0"
+                    MaxLength="50"
+                    VerticalContentAlignment="Center"
+                    Margin="0,0,0,15"/>
+
+                <TextBlock
+                    Text="Оберіть послугу:"
+                    FontSize="16"
+                    FontWeight="SemiBold"
+                    Margin="0,0,0,8"/>
+
+                <ComboBox
+                    x:Name="ServiceComboBox"
+                    Height="42"
+                    FontSize="16"
+                    VerticalContentAlignment="Center"
+                    Margin="0,0,0,25"/>
+
+                <Button
+                    Content="Зареєструватися в черзі"
+                    Height="45"
+                    Style="{StaticResource PrimaryButtonStyle}"
+                    Click="RegisterButton_Click"
+                    Margin="0,0,0,12"/>
+
+                <Button
+                    Content="Відкрити панель працівника"
+                    Height="45"
+                    Style="{StaticResource SecondaryButtonStyle}"
+                    Click="EmployeeButton_Click"/>
+
+                <Border
+                    Background="#F1F5F9"
+                    CornerRadius="8"
+                    Padding="15"
+                    Margin="0,25,0,0">
+
+                    <StackPanel>
+
+                        <TextBlock
+                            Text="Поточний статус:"
+                            FontSize="14"
+                            Foreground="#64748B"
+                            HorizontalAlignment="Center"/>
+
+                        <TextBlock
+                            Text="{Binding QueueStatus}"
+                            FontSize="17"
+                            FontWeight="SemiBold"
+                            Foreground="{StaticResource PrimaryBrush}"
+                            HorizontalAlignment="Center"
+                            TextWrapping="Wrap"
+                            Margin="0,5,0,0"/>
+
+                    </StackPanel>
+
+                </Border>
+
+            </StackPanel>
+
+        </Border>
+
+    </ScrollViewer>
+
+</Window>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LiveQueueServer/LiveQueueServer.csproj" Id="64154856-bad0-4220-9ab4-59d067a63257" />
+  <Project Path="LiveQueueSystem/LiveQueueSystem.csproj" />
+</Solution>
